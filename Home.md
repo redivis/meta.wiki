@@ -6,6 +6,4 @@ Welcome to the Redivis meta wiki!
 - [Querying](./querying)
 - [Management](./management)
 
-### (further documentation coming soon)
-
-#### [Roadmap](https://github.com/redivis/meta/wiki/Roadmap)
+### [Roadmap](https://github.com/redivis/meta/wiki/Roadmap)
