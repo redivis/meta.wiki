@@ -8,7 +8,7 @@ The documentation is currently under construction, and will be updated frequentl
 - [Querying](./querying)
 - [Management](./management)
 
-### [Resources]
+### Resources
 - [Release Notes](../releases)
 - [Roadmap](./Roadmap)
 - [Issue tracker](../issues)
