@@ -8,4 +8,7 @@ The documentation is currently under construction, and will be updated frequentl
 - [Querying](./querying)
 - [Management](./management)
 
-### [Roadmap](https://github.com/redivis/meta/wiki/Roadmap)
+### [Resources]
+- [Release Notes](../releases)
+- [Roadmap](./Roadmap)
+- [Issue tracker](../issues)
