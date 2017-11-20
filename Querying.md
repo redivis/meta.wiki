@@ -32,6 +32,8 @@ In the below example, records will be collapsed where our selected variables (`p
 
 ![Drop duplicates screenshot](../../meta/raw/master/assets/querying_dropDuplicates.png)
 
+** Note: currently, the "Over" and "Distinct" toggles are not implemented and should be left off.
+
 ### 5. Create aggregate variables  
 An aggregate variable can only be created when dropping duplicates — it allows for us to capture additional information from the rows that have been collapsed. For example, if multiple records all contained the same `provider_name` and `provider_street_address`, we could average the reimbursement_ratio across all of those records to obtain a new `aggregated_average_reimbursement_ratio` field:
 
