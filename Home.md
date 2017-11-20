@@ -3,10 +3,10 @@ Welcome to the Redivis wiki! This documentation is intended to provide you with 
 The documentation is currently under construction, and will be updated frequently within the coming weeks.
 
 ### Help
-- [Discovery](./discovery)
-- [Access](./access)
-- [Querying](./querying)
-- [Management](./management)
+- [Dataset Discovery](./discovery)
+- [Gaining Access to Data](./access)
+- [Querying and building cohorts](./querying)
+- [Managing your resources on Redivis](./management)
 
 ### Resources
 - [Release Notes](../releases)
